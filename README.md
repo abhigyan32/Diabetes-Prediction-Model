@@ -1,1 +1,1 @@
-# Diabetes-Prediction-Model
+# Diabetes-Disease-Prediction-Model
